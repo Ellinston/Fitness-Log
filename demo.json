@@ -1,0 +1,14 @@
+[
+  {
+    "type": "training",
+    "date": "2030-01-08",
+    "category": "strength",
+    "name": "深蹲"
+  },
+  {
+    "type": "training",
+    "date": "2030-01-09",
+    "category": "rest",
+    "name": "休息"
+  }
+]

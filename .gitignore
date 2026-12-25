@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+.env*
+!.env.example
+*.log
+__pycache__/
+.venv/
+*.db*
+*.sqlite*
+data/
+reports/
+*.csv
+*.png
+*.jpg
+*.bak
